@@ -1,0 +1,202 @@
+
+%============================================================
+% PLANTILLA -- INFORME DE COEVALUACION DE EXPOSICIONES (GA-EXP-02 - FORM)
+% Aplicaciones Distribuidas (ISR-701) -- UTEQ -- SPA 2026-2027
+% Compilacion: pdflatex -> pdflatex
+% Instrucciones: copie el bloque "INFORME DE UN EQUIPO" una vez por cada
+% equipo observado (todos menos el suyo) y reemplace los textos entre [ ].
+%============================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla,es-noquoting]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.2cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{amsmath}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{uteqBlue}{HTML}{0E3F7E}
+\definecolor{uteqGray}{HTML}{F3F4F6}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.3}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcommand{\hdr}[1]{\textcolor{white}{\textbf{#1}}}
+
+\begin{document}
+
+\begin{center}
+    {\Large\bfseries\color{uteqBlue} Informe de coevaluación de exposiciones}\\[4pt]
+    {\large Aplicaciones Distribuidas (ISR-701) --- GA-EXP-02 - FORM}\\[4pt]
+    Evaluador: Steffanny Loor Suárez \quad $\cdot$ \quad Equipo: LSZ \quad $\cdot$ \quad \\ Fechas de las sesiones: 26/11/2026 y 03/12/2026
+\end{center}
+
+\section{Equipo BMRZ --- T6: SOAP, REST y microservicios}
+
+\textbf{Fecha:} 26/11/2026
+
+\textbf{Hora de inicio:} 12:52 \quad \textbf{Hora de fin:} 13:10 \quad \textbf{Duración:} 20 min \quad \textbf{Tiempo asignado $T$:} 20 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+    \hline
+    \rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+    \hline
+    D1 & Cumplimiento de la guía (10) & 3 & No utilizaron Postman, no ejecutaron operaciones CRUD y tampoco mostraron SOAP con WSDL. \\
+    \hline
+    D2 & Fundamentación conceptual (20) & 3 & Explicaron SOAP, XML, REST y métodos HTTP. No confundieron términos ni confundieron REST con un protocolo. \\
+    \hline
+    D3 & Desarrollo técnico y demostración (15) & 1 & No ejecutaron operaciones CRUD ni mostraron alguna prueba de fallo. \\
+    \hline
+    D4 & Análisis crítico y recomendación (20) & 3 & Sí compararon SOAP y REST, pero solo hablaron sobre ello, no con un caso concreto. \\
+    \hline
+    D5 & Comunicación oral y visual (25) & 4 & Indicadores marcados: (b), (d) y (e). Pregunta no registrada. \\
+    \hline
+    D6 & Fuentes y créditos (10) & 3 & Solo alcancé a ver unas fuentes en algunas diapositivas. \\
+    \hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+    \frac{10(3)+20(3)+15(1)+20(3)+25(4)+10(3)}{40}=\frac{295}{40}\approx 7{,}4
+\]
+
+\textbf{Fortaleza:} Hablaron bien.
+
+\textbf{Mejora:} Falta presentar ejemplos claros.
+
+\textbf{Hoja de campo:} \texttt{hojas\_campo/1-BMRZ.jpeg}
+
+\clearpage
+
+\section{Equipo LTQZ --- T1, T2 y T3: RPC, gRPC y RMI}
+
+\textbf{Fecha:} 26/11/2026
+
+\textbf{Hora de inicio:} 13:15 \quad \textbf{Hora de fin:} 14:05 \quad \textbf{Duración:} 18 min \quad \textbf{Tiempo asignado $T$:} 20 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+    \hline
+    \rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+    \hline
+    D1 & Cumplimiento de la guía (10) & 3 & Identificaron RPC, RMI y gRPC. Solo se ejecutó una demostración de cliente y servidor. \\
+    \hline
+    D2 & Fundamentación conceptual (20) & 3 & Identificaron RPC, RMI y gRPC correctamente. El tema de la exposición al principio no estaba claro. \\
+    \hline
+    D3 & Desarrollo técnico y demostración (15) & 3 & Solo se ejecutó una demostración de cliente y servidor. \\
+    \hline
+    D4 & Análisis crítico y recomendación (20) & 3 & Se compararon RMI con RPC y también gRPC. \\
+    \hline
+    D5 & Comunicación oral y visual (25) & 3 & Indicadores marcados: (d) y (e). Pregunta no registrada. \\
+    \hline
+    D6 & Fuentes y créditos (10) & 3 & Sí se observaba que había referencias. \\
+    \hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+    \frac{10(3)+20(3)+15(3)+20(3)+25(3)+10(3)}{40}=\frac{300}{40}=7{,}5
+\]
+
+\textbf{Fortaleza:} Claridad en diferenciar a los tres.
+
+\textbf{Mejora:} Inicio de la presentación deben mejorar.
+
+\textbf{Hoja de campo:} \texttt{hojas\_campo/2-LTQZ.jpeg}
+
+\clearpage
+
+\section{Equipo BCM --- T4: Sockets TCP, UDP y WebSockets}
+
+\textbf{Fecha:} 26/11/2026
+
+\textbf{Hora de inicio:} 14:08 \quad \textbf{Hora de fin:} 14:30 \quad \textbf{Duración:} 22 min \quad \textbf{Tiempo asignado $T$:} 20 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+    \hline
+    \rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+    \hline
+    D1 & Cumplimiento de la guía (10) & 4 & Se identificaron sockets, dirección IP, puertos, conexión TCP, WebSockets y UDP. Mostraron un ejemplo en uno de los proyectos de fin de curso. \\
+    \hline
+    D2 & Fundamentación conceptual (20) & 4 & Se identificaron sockets, dirección IP, puertos, conexión TCP, WebSockets y UDP. Ningún error observado. \\
+    \hline
+    D3 & Desarrollo técnico y demostración (15) & 3 & Mostraron un ejemplo en uno de los proyectos de fin de curso en el que mostraban lo expuesto. \\
+    \hline
+    D4 & Análisis crítico y recomendación (20) & 3 & Compararon el funcionamiento de TCP, UDP y WebSockets. \\
+    \hline
+    D5 & Comunicación oral y visual (25) & 4 & Indicadores marcados: (d) y (e). Pregunta no registrada. \\
+    \hline
+    D6 & Fuentes y créditos (10) & 3 & Solo se observaban algunas, pero no decía a cuál fuente correspondía, ya que las fuentes se encontraban al final de las diapositivas. \\
+    \hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+    \frac{10(4)+20(4)+15(3)+20(3)+25(4)+10(3)}{40}=\frac{355}{40}\approx 8{,}9
+\]
+
+\textbf{Fortaleza:} Distinguieron bien los tres: TCP, UDP y WebSockets.
+
+\textbf{Mejora:} Incorporar más ejemplos.
+
+\textbf{Hoja de campo:} \texttt{hojas\_campo/3-BCM.jpeg}
+
+\clearpage
+
+\section{Equipo ACMM --- T5: MQTT y JMS}
+
+\textbf{Fecha:} 03/12/2026
+
+\textbf{Hora de inicio:} 12:47 \quad \textbf{Hora de fin:} 13:08 \quad \textbf{Duración:} 20 min \quad \textbf{Tiempo asignado $T$:} 20 min
+
+\begin{tabularx}{\linewidth}{|C{0.9cm}|L{3.4cm}|C{1.1cm}|Y|}
+    \hline
+    \rowcolor{uteqBlue}\hdr{D} & \hdr{Dimensión (peso)} & \hdr{Nivel} & \hdr{Evidencia concreta observada} \\
+    \hline
+    D1 & Cumplimiento de la guía (10) & 2 & Las diapositivas no desarrollaban específicamente MQTT ni JMS. \\
+    \hline
+    D2 & Fundamentación conceptual (20) & 3 & Mensajería asíncrona, publicación-suscripción, colas de mensajes, también cliente-servidor. \\
+    \hline
+    D3 & Desarrollo técnico y demostración (15) & 3 & Sí ejecutaron un programa y mostraron un diagrama de flujo de Spotify. \\
+    \hline
+    D4 & Análisis crítico y recomendación (20) & 3 & Compararon Spotify y SoundCloud. \\
+    \hline
+    D5 & Comunicación oral y visual (25) & 3 & Indicadores marcados: (b), (d) y (e). Pregunta no registrada. \\
+    \hline
+    D6 & Fuentes y créditos (10) & 3 & Fuentes de Spotify, Google Cloud, ACM y SoundCloud. \\
+    \hline
+\end{tabularx}
+
+\textbf{Nota sugerida:}
+\[
+    \frac{10(2)+20(3)+15(3)+20(3)+25(3)+10(3)}{40}=\frac{290}{40}\approx 7{,}3
+\]
+
+\textbf{Fortaleza:} Diagrama entendible.
+
+\textbf{Mejora:} Profundizar en MQTT y JMS.
+
+\textbf{Hoja de campo:} \texttt{hojas\_campo/4-ACMM.jpeg}
+
+\clearpage
+
+\section*{Declaración de uso de inteligencia artificial}
+
+\textbf{Herramienta:} ChatGPT (OpenAI).
+
+\textbf{Versión:} GPT-6.2, versión web.
+
+\textbf{Para qué se utilizó:} Lo usé como apoyo para comprender los criterios de evaluación, consultar conceptos técnicos, y para arreglar el formato LaTeX cuando transcribí las observaciones de las hojas de campo al archivo enviado por el docente.
+
+\textbf{Cómo se verificó:} Verifiqué que el documento LaTeX compilara correctamente a PDF.
+
+\end{document}
